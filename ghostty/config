@@ -1,1 +1,3 @@
 shell-integration-features = ssh-env
+# Selections go straight to the system clipboard (the macOS default keeps them in a Ghostty-only pasteboard).
+copy-on-select = clipboard
